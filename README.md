@@ -23,7 +23,7 @@ Faculty of Computing, Universiti Teknologi Malaysia (UTM) · Semester 1, 2026/20
 
 ## Overview
 
-This repository organizes the **Design Thinking** research, documentation, prototype evidence, and final deliverables for **Group S03-G7 (Tech Titans)** under **SCST1133 Data Engineering Ecosystem**, supervised by **Assoc. Prof. Dr. Mohd Shahizan Othman**.
+This repository organizes the **Design Thinking** research, documentation, prototype evidence and final deliverables for **Group S03-G7 (Tech Titans)** under **SCST1133 Data Engineering Ecosystem**, supervised by **Assoc. Prof. Dr. Mohd Shahizan Othman**.
 
 Our project applies the five-stage Design Thinking process (*Empathize, Define, Ideate, Prototype, Test*) to a campus data-engineering problem, designing **JomKerja** as an interactive **Figma** workspace prototype.
 
@@ -48,7 +48,7 @@ Our project applies the five-stage Design Thinking process (*Empathize, Define, 
 | 1 | Muhammad Amir Mujahid Nasrullah bin Imam Sunaryo | A26CS0203 | Leader · Prototype & Data Engineering Lead |
 | 2 | Nur Amni Najiha binti Nor Hizam | A26CS0289 | Test & Video Lead |
 | 3 | Seah Jia Xuan | A26CS0364 | Project Assistant · Empathize & Slides Lead |
-| 4 | Siti Nuraishah binti Mohd Hatta | | Define & Ideate Lead |
+| 4 | Siti Nuraishah binti Mohd Hatta | A26CS0377 | Define & Ideate Lead |
 
 ## Deliverables & Deadlines
 
@@ -65,7 +65,7 @@ Our project applies the five-stage Design Thinking process (*Empathize, Define, 
 
 ![Design Thinking Process & Assessment Checkpoints](assets/diagrams/design-thinking-process.png)
 
-Each phase template below contains structured headings, rubric prompts, and empty tables to be completed collaboratively by the team with real UTM research and testing evidence.
+Each phase document below contains structured headings, rubric prompts and team research tables completed collaboratively by the team.
 
 | Stage | Document | Focus |
 |---|---|---|
@@ -91,12 +91,12 @@ Each phase template below contains structured headings, rubric prompts, and empt
 │   ├── screenshots/                   # Low-fi wireframes & Figma prototype captures
 │   └── team/                          # Member portraits for report cover & slides
 ├── docs/
-│   ├── 01-empathize.md                # Phase 1: UTM survey (n = 37), interviews & data sources
+│   ├── 01-empathize.md                # Phase 1: UTM survey (n = 37), interviews (n = 3) & data sources
 │   ├── 02-define.md                   # Phase 2: POV, Jason Lim persona, journey map & needs
-│   ├── 03-ideate.md                   # Phase 3: 5-option data comparison table & ideation slot
+│   ├── 03-ideate.md                   # Phase 3: 5-option data comparison & JomKerja selection rationale
 │   ├── 04-prototype.md                # Phase 4: Wireframes, multi-faculty DFD, CSVs & Figma
-│   ├── 05-test.md                     # Phase 5: 5-task test protocol & feedback slot
-│   └── 06-reflections.md              # Individual reflections (Q1–Q3) & task summary
+│   ├── 05-test.md                     # Phase 5: 5-task test protocol, n = 12 evaluation & refinements
+│   └── 06-reflections.md              # Individual reflections (Q1–Q3) & team task summary
 ├── report/                            # Final report submission guide & S03-G7.pdf slot
 ├── slides/                            # Pecha Kucha slides guide & PDF slot
 ├── LOG_ACTIVITY.md                    # Official SCST1133 team activity log
@@ -106,6 +106,6 @@ Each phase template below contains structured headings, rubric prompts, and empt
 ## Contribution Workflow
 
 1. **Track work with Issues** — Open or claim a task using the [Design Thinking Task](.github/ISSUE_TEMPLATE/design-thinking-task.md) or [User Research Log](.github/ISSUE_TEMPLATE/user-research-log.md) issue template before starting work.
-2. **Place files in the right folders** — Write phase notes in [`docs/`](docs/), upload diagrams/photos/screenshots to the matching subfolder in [`assets/`](assets/), and put final PDFs in [`report/`](report/) or [`slides/`](slides/).
-3. **Log every contribution** — Add a dated row to the root [`LOG_ACTIVITY.md`](LOG_ACTIVITY.md) table with the phase, member name, task, source/tool used, and GitHub link.
+2. **Place files in the right folders** — Write phase notes in [`docs/`](docs/), upload diagrams, photos or screenshots to the matching subfolder in [`assets/`](assets/) and put final PDFs in [`report/`](report/) or [`slides/`](slides/).
+3. **Log every contribution** — Add a dated row to the root [`LOG_ACTIVITY.md`](LOG_ACTIVITY.md) table with the phase, member name, task, source or tool used and GitHub link.
 4. **Submit via Pull Request** — Use the [Pull Request template](.github/PULL_REQUEST_TEMPLATE.md) so teammates can review changes against the SCST1133 rubric before merging.

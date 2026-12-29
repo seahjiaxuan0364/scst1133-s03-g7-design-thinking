@@ -51,7 +51,7 @@ Based on the survey and interview findings, students need better communication, 
 | **GitHub Activity API** | `FC` | Student Teams | JSON (Read-Only API) | Daily Incremental |
 | **Google Drive / Docs Logs** | `FC`, `FKE`, `FKM` | Student Teams | JSON / CSV Revisions | Daily Incremental |
 | **Figma Version History** | `FC`, `FKM` | Student Teams | JSON (Read-Only API) | Daily Incremental |
-| **Excel / Forms Peer Logs** | `FKE`, `FKM` | Group Leaders | `.xlsx` / CSV Upload | Weekly Batch |
+| **Excel, Forms & CAD/Lab Uploads** | `FKE`, `FKM` | Group Leaders & Teams | `.xlsx` / CSV / CAD-Lab | Weekly Batch |
 | **UTM e-Learning Roster** | `FC`, `FKE`, `FKM` | Course Lecturers | CSV / Excel Export | Per Semester (Full Load) |
 
 ---

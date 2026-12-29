@@ -13,7 +13,7 @@
 | **Low-Fi Wireframes (Figma)** | [Open Low-Fi Wireframes](https://www.figma.com/proto/XTq5hgKjSCTvnDoUXtBeXt?node-id=5-2&starting-point-node-id=5-2) | 4 grayscale wireframes with user questions |
 | **Figma Design File** | [View Figma File](https://www.figma.com/design/XTq5hgKjSCTvnDoUXtBeXt) | Both Low-Fi and High-Fi pages |
 | **Editable Data Flow Diagram (draw.io)** | [Source `.drawio`](../assets/diagrams/jomkerja-dfd-level0-level1.drawio) · [View in Browser](https://viewer.diagrams.net/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fseahjiaxuan0364%2Fscst1133-s03-g7-design-thinking%2Fmain%2Fassets%2Fdiagrams%2Fjomkerja-dfd-level0-level1.drawio) | 2 tabs: Level 0 Context & Level 1 Detailed DFD |
-| **Sample Data (Before & After)** | [Raw CSV](../assets/data/sample-contributions-raw.csv) · [Clean CSV](../assets/data/sample-contributions-clean.csv) | Simulated sample data across `FC`, `FKE` and `FKM` |
+| **Sample Data (Before & After)** | [Raw CSV](../assets/data/sample-contributions-raw.csv) · [Clean CSV](../assets/data/sample-contributions-clean.csv) | 312 simulated raw rows (`284` clean) across 31 groups (`FC`, `FKE` and `FKM`) |
 
 ---
 
@@ -32,7 +32,7 @@ We first drew four simple grayscale wireframes in Figma to test the layout cheap
 
 ## 2. Data Flow Diagrams (Generation → Ingestion → Storage → Transformation → Serving)
 
-JomKerja acts as the **Generation** stage of a multi-faculty data pipeline across **FC** (Faculty of Computing), **FKE** (Faculty of Electrical Engineering) and **FKM** (Faculty of Mechanical Engineering). The pipeline separates editable project plans (`D1`), clean work logs (`D2`) and the locked contribution record (`D3`), with Governance and Malaysia PDPA 2010 rules applied at every step.
+JomKerja acts as the **Generation** stage of a multi-faculty data pipeline across **FC** (Faculty of Computing), **FKE** (Faculty of Electrical Engineering) and **FKM** (Faculty of Mechanical Engineering). The pipeline stores data in managed **PostgreSQL** tables (`AWS RDS PostgreSQL` reference architecture) separating editable project plans (`D1`), clean work logs (`D2`) and the locked contribution record (`D3`), with Governance and Malaysia PDPA 2010 rules applied at every step. Spreadsheets and CSV uploads are external input files only, never database storage.
 
 - **Editable Source:** [`assets/diagrams/jomkerja-dfd-level0-level1.drawio`](../assets/diagrams/jomkerja-dfd-level0-level1.drawio) ([Open in draw.io viewer](https://viewer.diagrams.net/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fseahjiaxuan0364%2Fscst1133-s03-g7-design-thinking%2Fmain%2Fassets%2Fdiagrams%2Fjomkerja-dfd-level0-level1.drawio))
 
@@ -40,22 +40,22 @@ JomKerja acts as the **Generation** stage of a multi-faculty data pipeline acros
 
 ![DFD Level 0 — Multi-Faculty Context Diagram](../assets/diagrams/dfd-level-0.png)
 
-- **Summary:** Process `0 (JomKerja Data Platform)` links five external groups across `FC`, `FKE` and `FKM`: **Group Leaders** submit briefs, rubrics and approvals and view task plans and fairness dashboards; **UTM Students** submit free hours and work links and receive tasks, best meeting slots, rubric feedback and their share; **External Tools & e-Learning** (`GitHub`, `Google Docs`, `Figma`, `Excel/CSV`) send read-only work activity and roster files; **Course Lecturers** receive the printable **A4 Contribution Report (PDF)**; and **Faculty Coordinators** view the **Cross-Faculty Comparison Dashboard**.
+- **Summary:** Process `0 (JomKerja Data Platform)` links five external groups across `FC`, `FKE` and `FKM`: **Group Leaders** submit briefs, rubrics and approvals and view task plans and fairness dashboards; **UTM Students** submit free hours and work links and receive tasks, best meeting slots, rubric feedback and their share; **External Tools & e-Learning** (`GitHub`, `Google Docs`, `Figma`, `CSV/CAD`) send read-only work activity and roster files; **Course Lecturers** receive the printable **A4 Contribution Report (PDF)**; and **Faculty Coordinators** view the **Cross-Faculty Comparison Dashboard**.
 
 ### Level 1 — Detailed Data Engineering Lifecycle DFD
 
 ![DFD Level 1 — Detailed Data Engineering Lifecycle DFD](../assets/diagrams/dfd-level-1.png)
 
-| Process / Store | Lifecycle Stage & Name | Inputs / Writes | Outputs / Reads | Role in Pipeline |
+| Process / Store | Lifecycle Stage & Name | Inputs / Writes | Outputs / Reads | How It Works (Backend & Database Stack) |
 |---|---|---|---|---|
-| **Process 1.0** | Generation & Ingestion · Parse Brief & Split Tasks | Assignment briefs & rubrics (`Group Leaders`) | Assigned task plans (`Group Leaders`); Tasks & faculty code (`→ D1`) | Saves tasks with faculty code (`site_id`) and equal mark weights on submit |
-| **Process 2.0** | Generation & Ingestion · Aggregate Team Availability | Weekly free slots (`UTM Students`); Team availability slots (`← D1`) | Updated availability slots (`→ D1`); Best meeting slots (`UTM Students`) | Saves weekly free hours (*Bila Free?*) and ranks the best group meeting times |
-| **Process 3.0** | Ingestion & Cleaning · Ingest, Clean & Verify Evidence | Deliverable links (`UTM Students`); Approval decisions (`Group Leaders`); Commits, revisions, versions & roster CSVs (`External Tools & e-Learning`); Rubric criteria (`← D1`) | Read-only sync & export requests (`External Tools`); Rubric feedback (`UTM Students`); Approved task status (`→ D1`); Verified work logs (`→ D2`) | Runs daily sync, cleans and checks records against quality rules, hides student IDs under PDPA and saves clean logs |
-| **Process 4.0** | Transformation · Compute Contribution Share | Approved task weights (`← D1`); Verified work logs (`← D2`) | Verified share % & log (`→ D3`) | Combines `D1` and `D2` to calculate each member's verified mark share by faculty |
-| **Process 5.0** | Serving · Serve Dashboards & A4 Report | Tasks & room details (`← D1`); Work log links (`← D2`); Verified share records (`← D3`) | Fairness dashboards (`Group Leaders`); Tasks & fairness share (`UTM Students`); A4 Contribution Report PDF (`Course Lecturers`); Cross-Faculty Comparison Dashboard (`Faculty Coordinators`) | Produces per-group A4 reports for lecturers and side-by-side faculty comparisons |
-| **Store D1** | Storage · Rooms & Tasks | Written by `1.0`, `2.0`, `3.0` | Read by `2.0`, `3.0`, `4.0`, `5.0` | Stores room details, faculty code (`site_id`), rubrics, task weights and schedules |
-| **Store D2** | Storage · Clean Work Logs | Written by `3.0` | Read by `4.0`, `5.0` | Stores clean, deduplicated activity logs from GitHub, Docs, Figma and uploaded CSVs |
-| **Store D3** | Storage · Contribution Record | Written by `4.0` | Read by `5.0` | Locked record of verified contribution percentages for fair grading and faculty reports |
+| **Process 1.0** | Generation & Ingestion · Parse Brief & Split Tasks | Assignment briefs & rubrics (`Group Leaders`) | Assigned task plans (`Group Leaders`); Tasks & faculty code (`→ D1`) | Web workspace sends briefs and equal mark-weighted tasks via a backend REST API into PostgreSQL (`D1`), tagged with `site_id` |
+| **Process 2.0** | Generation & Ingestion · Aggregate Team Availability | Weekly free slots (`UTM Students`); Team availability slots (`← D1`) | Updated availability slots (`→ D1`); Best meeting slots (`UTM Students`) | Backend API saves weekly free slots (*Bila Free?*) into PostgreSQL (`D1`) and ranks the top overlapping meeting times |
+| **Process 3.0** | Ingestion & Cleaning · Ingest, Clean & Verify Evidence | Deliverable links (`UTM Students`); Approval decisions (`Group Leaders`); Commits, revisions, versions & roster CSVs (`External Tools & e-Learning`); Rubric criteria (`← D1`) | Read-only sync & export requests (`External Tools`); Rubric feedback (`UTM Students`); Approved task status (`→ D1`); Verified work logs (`→ D2`) | Scheduled Python ETL worker pulls read-only APIs and CSV/CAD uploads into raw object staging, runs 6 cleaning rules, SHA-256 hashes matric IDs and loads PostgreSQL (`D2`) |
+| **Process 4.0** | Transformation · Compute Contribution Share | Approved task weights (`← D1`); Verified work logs (`← D2`) | Verified share % & log (`→ D3`) | Scheduled SQL jobs join `D1` weights with `D2` clean logs inside PostgreSQL to calculate verified share `%` and `< 15%` risk flags into locked table `D3` |
+| **Process 5.0** | Serving · Serve Dashboards & A4 Report | Tasks & room details (`← D1`); Work log links (`← D2`); Verified share records (`← D3`) | Fairness dashboards (`Group Leaders`); Tasks & fairness share (`UTM Students`); A4 Contribution Report PDF (`Course Lecturers`); Cross-Faculty Comparison Dashboard (`Faculty Coordinators`) | Read-only SQL views (`v_faculty_fairness_summary`, `v_data_quality_summary`) feed the Cross-Faculty Comparison Dashboard and printable A4 Lecturer PDF export |
+| **Store D1** | Storage · Rooms & Tasks (PostgreSQL) | Written by `1.0`, `2.0`, `3.0` | Read by `2.0`, `3.0`, `4.0`, `5.0` | Managed PostgreSQL tables (`AWS RDS PostgreSQL`) storing room details, `site_id`, rubrics, task weights and schedules |
+| **Store D2** | Storage · Clean Work Logs (PostgreSQL) | Written by `3.0` | Read by `4.0`, `5.0` | Managed PostgreSQL table storing clean, deduplicated activity logs from GitHub, Docs, Figma and uploaded CSV/CAD files |
+| **Store D3** | Storage · Contribution Record (PostgreSQL) | Written by `4.0` | Read by `5.0` | Locked PostgreSQL table of verified contribution percentages for fair grading and cross-faculty comparison |
 
 ---
 
@@ -74,20 +74,20 @@ Every faculty (`FC`, `FKE` and `FKM`) maps into the same table columns. Adding `
 |---|---|---|---|---|---|
 | JomKerja Room Tasks & Schedules | `FC`, `FKE`, `FKM` | Real-time (saved on submit) | Immediate | Incremental | Student or leader action in workspace |
 | GitHub, Google Docs & Figma APIs | `FC`, `FKE`, `FKM` | Scheduled batch (read-only API) | Daily (00:00 MYT) + on review | Incremental (new records only) | Automated daily sync |
-| Excel / Forms Peer Logs | `FKE`, `FKM` | Scheduled batch upload | Weekly | Incremental (by date) | Group leader file upload |
+| Excel, Forms & CAD/Lab Uploads | `FKE`, `FKM` | Scheduled batch upload | Weekly | Incremental (by date) | Group leader or team file upload (`CAD_LAB_UPLOAD`, `.xlsx`, CSV) |
 | UTM e-Learning Rosters & Rubrics | `FC`, `FKE`, `FKM` | Batch file import | Once per semester (Week 1) | Full load | Course lecturer upload |
 
 ### Data Quality Rules (Before → After Cleaning)
-Sample files: [`sample-contributions-raw.csv`](../assets/data/sample-contributions-raw.csv) (`12` raw rows) → [`sample-contributions-clean.csv`](../assets/data/sample-contributions-clean.csv) (`11` clean rows: `1` duplicate removed, `2` errors flagged).
+Sample files: [`sample-contributions-raw.csv`](../assets/data/sample-contributions-raw.csv) (`312` raw rows across `31` groups) → [`sample-contributions-clean.csv`](../assets/data/sample-contributions-clean.csv) (`293` deduplicated rows: `19` duplicates removed, `9` errors flagged, `284` clean valid rows saved to `D2`).
 
 | Cleaning Rule | Before Cleaning (Raw Sample) | After Cleaning (Standardized) |
 |---|---|---|
 | **Standard faculty codes (`site_id`)** | `"Comp Science"`, `"fc"`, `"F.K.E"`, `"Mech Eng"` | `FC`, `FKE`, `FKM` |
-| **Matric check & PDPA privacy** | `"a26cs0203 "`, `" a25ke0114"`, blank matric | Checked against UTM format (e.g., `A26CS0203`), replaced with hidden ID `USR-1147B62C`; blank flagged (`FLAG_MISSING_OR_BAD_MATRIC`) |
+| **Matric check & PDPA privacy** | `"a26cs0203 "`, `" a25ke0226"`, blank or bad matric | Checked against UTM format (e.g., `A26CS0203`), SHA-256 hashed to `USR-1147B62C`; invalid matrics flagged (`FLAG_MISSING_OR_BAD_MATRIC`) |
 | **Standard date format** | `"22/12/2026"`, `"Dec 21, 2026"`, `"20-12-2026"` | `2026-12-22`, `2026-12-21`, `2026-12-20` |
-| **Remove duplicates** | Two identical `PR #14` entries on `2026-12-22` (`FC`, `S03-G7`) | Kept as `1` unique row |
-| **Check mark & weight limits** | `verified_marks = -5` (`FKE`, `E01-G3`) | Flagged (`FLAG_INVALID_MARK_RANGE`) for review before saving |
-| **Shared definitions** | Guesswork from chat replies | *Verified Contribution* = linked work log + leader approval; *Free-Riding Risk* = `< 15%` verified share |
+| **Remove duplicates** | Two identical `PR #14` entries on `2026-12-22` (`19` duplicates total across `312` raw rows) | Kept as `1` unique row (`293` deduplicated rows total) |
+| **Check mark & weight limits** | `verified_marks = -5` (`FKE`, `E01-G3`) & out-of-range marks | `9` rows flagged (`FLAG_INVALID_MARK_RANGE` / `FLAG_MISSING_OR_BAD_MATRIC`); `284` clean valid rows saved to `D2` |
+| **Shared definitions & source mapping** | Guesswork from chat replies; unmapped CAD/lab sheets | *Verified Contribution* = linked work log (`incl. CAD_LAB_UPLOAD`) + leader approval; *Free-Riding Risk* = `< 15%` verified share |
 
 ---
 
@@ -97,7 +97,7 @@ Sample files: [`sample-contributions-raw.csv`](../assets/data/sample-contributio
 
 ![Multi-Faculty Contribution & Fairness Comparison Dashboard](../assets/diagrams/faculty-comparison-dashboard.png)
 
-> **Simulated Sample Notice:** This 31-group view (`12 FC`, `10 FKE`, `9 FKM`) uses clearly labeled simulated data to demonstrate cross-faculty comparison and cleaning alongside our real `n = 37` UTM survey results.
+> **Simulated Sample Notice:** This 31-group view (`12 FC`, `10 FKE` and `9 FKM`) is computed directly from the `312` simulated raw records (`284` clean valid records; `83.0%` mean balance, `87.3%` on-time delivery, `12.9%` free-riding risk) to demonstrate cross-faculty consolidation and cleaning alongside our real `n = 37` UTM survey results.
 
 ### Governance, Access Control & PDPA 2010
 

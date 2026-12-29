@@ -23,7 +23,7 @@
         <mxCell id="e_student" value="&lt;div style=&quot;font-size:9px;color:#64748B;font-weight:700;&quot;&gt;EXTERNAL ENTITY&lt;/div&gt;&lt;b&gt;UTM Students&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9.5px;color:#64748B;&quot;&gt;FC · FKE · FKM&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#0F172A;strokeWidth=1.65;fontFamily=Helvetica;fontSize=11.5;fontColor=#0F172A;spacing=6;" vertex="1" parent="1">
           <mxGeometry x="40" y="296" width="215" height="106" as="geometry" />
         </mxCell>
-        <mxCell id="e_tools" value="&lt;div style=&quot;font-size:9px;color:#64748B;font-weight:700;&quot;&gt;EXTERNAL ENTITY&lt;/div&gt;&lt;b&gt;External Tools &amp;amp; e-Learning&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9px;color:#64748B;&quot;&gt;GitHub · Docs · Figma · Excel/CSV&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#0F172A;strokeWidth=1.65;fontFamily=Helvetica;fontSize=11.5;fontColor=#0F172A;spacing=6;" vertex="1" parent="1">
+        <mxCell id="e_tools" value="&lt;div style=&quot;font-size:9px;color:#64748B;font-weight:700;&quot;&gt;EXTERNAL ENTITY&lt;/div&gt;&lt;b&gt;External Tools &amp;amp; e-Learning&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9px;color:#64748B;&quot;&gt;GitHub · Docs · Figma · CSV/CAD&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#0F172A;strokeWidth=1.65;fontFamily=Helvetica;fontSize=11.5;fontColor=#0F172A;spacing=6;" vertex="1" parent="1">
           <mxGeometry x="995" y="88" width="225" height="94" as="geometry" />
         </mxCell>
         <mxCell id="e_lecturer" value="&lt;div style=&quot;font-size:9px;color:#64748B;font-weight:700;&quot;&gt;EXTERNAL ENTITY&lt;/div&gt;&lt;b&gt;Course Lecturers&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9.5px;color:#64748B;&quot;&gt;FC · FKE · FKM&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#0F172A;strokeWidth=1.65;fontFamily=Helvetica;fontSize=11.5;fontColor=#0F172A;spacing=6;" vertex="1" parent="1">
@@ -109,8 +109,8 @@
         <mxCell id="stg_ing" value="2. INGESTION &amp;amp; 4. TRANSFORMATION" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1;fontFamily=Helvetica;fontSize=9.5;fontStyle=1;fontColor=#0F766E;align=center;verticalAlign=middle;" vertex="1" parent="1">
           <mxGeometry x="530" y="68" width="275" height="24" as="geometry" />
         </mxCell>
-        <mxCell id="stg_sto" value="3. STORAGE (D1–D3) &amp;amp; 5. SERVING" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1;fontFamily=Helvetica;fontSize=9.5;fontStyle=1;fontColor=#0F766E;align=center;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="1070" y="68" width="270" height="24" as="geometry" />
+        <mxCell id="stg_sto" value="3. STORAGE (PostgreSQL D1–D3) &amp;amp; 5. SERVING" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1;fontFamily=Helvetica;fontSize=9.5;fontStyle=1;fontColor=#0F766E;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1055" y="68" width="300" height="24" as="geometry" />
         </mxCell>
         <mxCell id="e1_leader" value="&lt;div style=&quot;font-size:8.5px;color:#64748B;font-weight:700;&quot;&gt;EXTERNAL ENTITY&lt;/div&gt;&lt;b&gt;Group Leaders&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9px;color:#64748B;&quot;&gt;FC · FKE · FKM&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#0F172A;strokeWidth=1.65;fontFamily=Helvetica;fontSize=11.5;fontColor=#0F172A;spacing=6;" vertex="1" parent="1">
           <mxGeometry x="120" y="112" width="200" height="76" as="geometry" />
@@ -118,7 +118,7 @@
         <mxCell id="e1_student" value="&lt;div style=&quot;font-size:8.5px;color:#64748B;font-weight:700;&quot;&gt;EXTERNAL ENTITY&lt;/div&gt;&lt;b&gt;UTM Students&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9px;color:#64748B;&quot;&gt;FC · FKE · FKM&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#0F172A;strokeWidth=1.65;fontFamily=Helvetica;fontSize=11.5;fontColor=#0F172A;spacing=6;" vertex="1" parent="1">
           <mxGeometry x="120" y="266" width="200" height="76" as="geometry" />
         </mxCell>
-        <mxCell id="e1_tools" value="&lt;div style=&quot;font-size:8.5px;color:#64748B;font-weight:700;&quot;&gt;EXTERNAL ENTITY&lt;/div&gt;&lt;b&gt;External Tools &amp;amp; e-Learning&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9px;color:#64748B;&quot;&gt;GitHub · Docs · Figma · Excel/CSV&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#0F172A;strokeWidth=1.65;fontFamily=Helvetica;fontSize=11.5;fontColor=#0F172A;spacing=6;" vertex="1" parent="1">
+        <mxCell id="e1_tools" value="&lt;div style=&quot;font-size:8.5px;color:#64748B;font-weight:700;&quot;&gt;EXTERNAL ENTITY&lt;/div&gt;&lt;b&gt;External Tools &amp;amp; e-Learning&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9px;color:#64748B;&quot;&gt;GitHub · Docs · Figma · CSV/CAD&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#0F172A;strokeWidth=1.65;fontFamily=Helvetica;fontSize=11.5;fontColor=#0F172A;spacing=6;" vertex="1" parent="1">
           <mxGeometry x="120" y="548" width="200" height="82" as="geometry" />
         </mxCell>
         <mxCell id="p1" value="1.0  ·  GENERATION &amp;amp; INGESTION" style="swimlane;html=1;rounded=1;arcSize=10;startSize=24;collapsible=0;fillColor=#F0FDFA;swimlaneFillColor=#FFFFFF;strokeColor=#0F766E;strokeWidth=1.7;fontFamily=Helvetica;fontSize=10;fontStyle=1;fontColor=#0F766E;swimlaneLine=1;" vertex="1" parent="1">
@@ -136,19 +136,19 @@
         <mxCell id="p3" value="3.0  ·  INGESTION &amp;amp; CLEANING" style="swimlane;html=1;rounded=1;arcSize=10;startSize=24;collapsible=0;fillColor=#F0FDFA;swimlaneFillColor=#FFFFFF;strokeColor=#0F766E;strokeWidth=1.7;fontFamily=Helvetica;fontSize=10;fontStyle=1;fontColor=#0F766E;swimlaneLine=1;" vertex="1" parent="1">
           <mxGeometry x="530" y="412" width="275" height="114" as="geometry" />
         </mxCell>
-        <mxCell id="p3_body" value="&lt;b&gt;Ingest, Clean &amp;amp; Verify Evidence&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9.5px;color:#475569;&quot;&gt;Daily sync · clean data · hide student IDs&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=11.5;fontColor=#0F172A;spacing=6;" vertex="1" parent="p3">
+        <mxCell id="p3_body" value="&lt;b&gt;Ingest, Clean &amp;amp; Verify Evidence&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9.5px;color:#475569;&quot;&gt;Python ETL · 6 rules · hash student IDs&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=11.5;fontColor=#0F172A;spacing=6;" vertex="1" parent="p3">
           <mxGeometry x="0" y="24" width="275" height="90" as="geometry" />
         </mxCell>
         <mxCell id="p4" value="4.0  ·  TRANSFORMATION" style="swimlane;html=1;rounded=1;arcSize=10;startSize=24;collapsible=0;fillColor=#F0FDFA;swimlaneFillColor=#FFFFFF;strokeColor=#0F766E;strokeWidth=1.7;fontFamily=Helvetica;fontSize=10;fontStyle=1;fontColor=#0F766E;swimlaneLine=1;" vertex="1" parent="1">
           <mxGeometry x="530" y="582" width="275" height="96" as="geometry" />
         </mxCell>
-        <mxCell id="p4_body" value="&lt;b&gt;Compute Contribution Share&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9.5px;color:#475569;&quot;&gt;Calculate verified share % by faculty code&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=11.5;fontColor=#0F172A;spacing=6;" vertex="1" parent="p4">
+        <mxCell id="p4_body" value="&lt;b&gt;Compute Contribution Share&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9.5px;color:#475569;&quot;&gt;SQL job · verified share % &amp;amp; &amp;lt; 15% risk&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=11.5;fontColor=#0F172A;spacing=6;" vertex="1" parent="p4">
           <mxGeometry x="0" y="24" width="275" height="72" as="geometry" />
         </mxCell>
         <mxCell id="p5" value="5.0  ·  SERVING" style="swimlane;html=1;rounded=1;arcSize=10;startSize=24;collapsible=0;fillColor=#F0FDFA;swimlaneFillColor=#FFFFFF;strokeColor=#0F766E;strokeWidth=1.7;fontFamily=Helvetica;fontSize=10;fontStyle=1;fontColor=#0F766E;swimlaneLine=1;" vertex="1" parent="1">
           <mxGeometry x="530" y="738" width="275" height="126" as="geometry" />
         </mxCell>
-        <mxCell id="p5_body" value="&lt;b&gt;Serve Dashboards &amp;amp; A4 Report&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9.5px;color:#475569;&quot;&gt;Per-group A4 report &amp;amp; faculty comparison&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=11.5;fontColor=#0F172A;spacing=6;" vertex="1" parent="p5">
+        <mxCell id="p5_body" value="&lt;b&gt;Serve Dashboards &amp;amp; A4 Report&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9.5px;color:#475569;&quot;&gt;SQL views · A4 report &amp;amp; faculty comparison&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=11.5;fontColor=#0F172A;spacing=6;" vertex="1" parent="p5">
           <mxGeometry x="0" y="24" width="275" height="102" as="geometry" />
         </mxCell>
         <mxCell id="d1" value="" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.6;container=1;collapsible=0;pointerEvents=1;" vertex="1" parent="1">
@@ -157,7 +157,7 @@
         <mxCell id="d1_id" value="D1" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=0;right=1;fillColor=#F1F5F9;strokeColor=#475569;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontStyle=1;fontColor=#0F766E;" vertex="1" parent="d1">
           <mxGeometry x="0" y="0" width="42" height="84" as="geometry" />
         </mxCell>
-        <mxCell id="d1_lbl" value="&lt;b&gt;Rooms &amp;amp; Tasks&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9.5px;color:#64748B;&quot;&gt;Faculty code, rubrics, weights, slots&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;spacingLeft=10;spacingRight=8;" vertex="1" parent="d1">
+        <mxCell id="d1_lbl" value="&lt;b&gt;Rooms &amp;amp; Tasks&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9.5px;color:#64748B;&quot;&gt;PostgreSQL · faculty code, weights, slots&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;spacingLeft=10;spacingRight=8;" vertex="1" parent="d1">
           <mxGeometry x="42" y="0" width="228" height="84" as="geometry" />
         </mxCell>
         <mxCell id="d2" value="" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.6;container=1;collapsible=0;pointerEvents=1;" vertex="1" parent="1">
@@ -166,7 +166,7 @@
         <mxCell id="d2_id" value="D2" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=0;right=1;fillColor=#F1F5F9;strokeColor=#475569;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontStyle=1;fontColor=#0F766E;" vertex="1" parent="d2">
           <mxGeometry x="0" y="0" width="42" height="84" as="geometry" />
         </mxCell>
-        <mxCell id="d2_lbl" value="&lt;b&gt;Clean Work Logs&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9.5px;color:#64748B;&quot;&gt;Standardized &amp;amp; deduplicated activity logs&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;spacingLeft=10;spacingRight=8;" vertex="1" parent="d2">
+        <mxCell id="d2_lbl" value="&lt;b&gt;Clean Work Logs&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9.5px;color:#64748B;&quot;&gt;PostgreSQL · clean deduplicated logs&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;spacingLeft=10;spacingRight=8;" vertex="1" parent="d2">
           <mxGeometry x="42" y="0" width="228" height="84" as="geometry" />
         </mxCell>
         <mxCell id="d3" value="" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.6;container=1;collapsible=0;pointerEvents=1;" vertex="1" parent="1">
@@ -175,7 +175,7 @@
         <mxCell id="d3_id" value="D3" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=0;right=1;fillColor=#F1F5F9;strokeColor=#475569;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontStyle=1;fontColor=#0F766E;" vertex="1" parent="d3">
           <mxGeometry x="0" y="0" width="42" height="84" as="geometry" />
         </mxCell>
-        <mxCell id="d3_lbl" value="&lt;b&gt;Contribution Record&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9.5px;color:#64748B;&quot;&gt;Locked record of verified shares by faculty&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;spacingLeft=10;spacingRight=8;" vertex="1" parent="d3">
+        <mxCell id="d3_lbl" value="&lt;b&gt;Contribution Record&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9.5px;color:#64748B;&quot;&gt;PostgreSQL · locked shares by faculty&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;spacingLeft=10;spacingRight=8;" vertex="1" parent="d3">
           <mxGeometry x="42" y="0" width="228" height="84" as="geometry" />
         </mxCell>
         <mxCell id="e1_lecturer" value="&lt;div style=&quot;font-size:8.5px;color:#64748B;font-weight:700;&quot;&gt;EXTERNAL ENTITY&lt;/div&gt;&lt;b&gt;Course Lecturers&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9px;color:#64748B;&quot;&gt;FC · FKE · FKM&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#0F172A;strokeWidth=1.65;fontFamily=Helvetica;fontSize=11.5;fontColor=#0F172A;spacing=6;" vertex="1" parent="1">

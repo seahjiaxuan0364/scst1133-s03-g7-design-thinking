@@ -11,7 +11,7 @@
 
 <!-- Document the brainstorming session (date, participants, technique such as Crazy 8s / Mind Mapping / Affinity Clustering) and link whiteboard or sticky-note photos in ../assets/evidence/. -->
 
-- **Session Date:** 12 Dec 2026
+- **Session Date:** 26 Dec 2026
 - **Participants:** Siti Nuraishah binti Mohd Hatta (`A26CS0377`, Group S03-G7) + 2 UTM Student Stakeholders (Survey Respondents, FC & FKE)
 - **Technique Used:** In-Person Stakeholder Co-Design / HMW Brainstorming Session *(findings brought back to Group S03-G7 for Three Lenses scoring)*
 - **Brainstorming Evidence Slot:** ![Stakeholder Brainstorming Session](../assets/evidence/brainstorming-board.png)

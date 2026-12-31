@@ -11,10 +11,10 @@
 
 <!-- Document the brainstorming session (date, participants, technique such as Crazy 8s / Mind Mapping / Affinity Clustering) and link whiteboard or sticky-note photos in ../assets/evidence/. -->
 
-- **Session Date:** _[DD MMM YYYY]_
-- **Participants:** _[List attending members]_
-- **Technique Used:** _[e.g., Brainwriting, Affinity Map, How Might We Clustering]_
-- **Brainstorming Evidence Slot:** `![Brainstorming Board](../assets/evidence/brainstorming-board.png)`
+- **Session Date:** 01 Jan 2027
+- **Participants:** Siti Nuraishah binti Mohd Hatta (`A26CS0377`, Group S03-G7) + 2 UTM Student Stakeholders (Survey Respondents, FC & FKE)
+- **Technique Used:** In-Person Stakeholder Co-Design / HMW Brainstorming Session *(findings brought back to Group S03-G7 for Three Lenses scoring)*
+- **Brainstorming Evidence Slot:** ![Stakeholder Brainstorming Session](../assets/evidence/brainstorming-board.png)
 
 **Brainstorming Rules Checklist (Topic 4):**
 - [ ] One conversation at a time
@@ -27,10 +27,9 @@
 - [ ] Defer judgement
 
 **Raw Ideas Captured:**
-- _[Raw idea / cluster 1]_
-- _[Raw idea / cluster 2]_
-- _[Raw idea / cluster 3]_
-
+- Automated weekly WhatsApp reminder for overdue tasks
+- Simple task weight percentage split right from Week 1
+- One link to view GitHub, Google Docs and Figma progress without switching apps
 ---
 
 ## 2. Data-Based Solution Comparison (3–5 Ideas)

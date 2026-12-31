@@ -39,11 +39,21 @@
 
 | Idea # | Solution Concept | Data Inputs & Processing | Pros | Cons / Risks | Three Lenses (Desirable / Feasible / Viable) | Weighted Score (Scale 1–5) |
 |---|---|---|---|---|---|---|
-| **1** | **WhatsApp Contribution Bot** | Chat check-in messages parsed into a simple tally | Zero setup; uses WhatsApp (`78.4%`) | Self-reported replies only; no GitHub/Docs/Figma proof or lecturer report | Desirable: Low · Feasible: High · Viable: Low | **2.50** (4th) |
-| **2** | **Shared Excel Weighted Tracker** | Manual spreadsheet rows updated by group leaders across faculties | Familiar format; simple weighted formula | High manual retyping; broken formats and conflicting copies across sites | Desirable: Low · Feasible: High · Viable: Medium | **2.40** (5th) |
-| **3** | **UTM e-Learning Peer Plugin** | End-of-semester peer rating forms exported from UTM e-Learning | Direct lecturer integration | End-of-term memory only; no live task tracking or multi-tool work logs | Desirable: Medium · Feasible: Medium · Viable: High | **2.70** (2nd) |
-| **4** | **GitHub-Only Commit Dashboard** | Automated read-only GitHub API commit & PR counts | Objective code logs with low manual entry | Fits Computing (`FC`) only; excludes `FKE`/`FKM` Docs, CAD and Excel work | Desirable: Low · Feasible: Medium · Viable: Low | **2.65** (3rd) |
-| **5** | **JomKerja Unified Workspace (Selected)** | Room tasks + read-only GitHub, Google Docs, Figma APIs, weekly Excel/Forms uploads & e-Learning rosters standardized by `site_id` | Connects all faculty tools; automated cleaning & PDPA privacy; A4 Lecturer Report + Cross-Faculty Dashboard | Requires initial room setup and student consent on join | Desirable: High (`83.7%` value) · Feasible: High (standard template + read-only sync) · Viable: High (scales across `FC`/`FKE`/`FKM`) | **4.80** (1st — Selected) |
+| **1** | **WhatsApp Contribution Bot** | Chat check-in messages parsed into a simple tally | Zero setup; uses WhatsApp (`78.4%`) | Self-reported replies & message counts only; no actual work quality, GitHub/Docs/Figma proof or lecturer report | Desirable: Low · Feasible: High · Viable: Low | **2.50** (4th) |
+| **2** | **Shared Excel Weighted Tracker** | Manual spreadsheet rows updated by group leaders across faculties | Familiar format; simple weighted formula | Relies on manual entry; lacks authentication of recorded activities; broken formats and conflicting copies across sites | Desirable: Low · Feasible: High · Viable: Medium | **2.40** (5th) |
+| **3** | **UTM e-Learning Peer Plugin** | End-of-semester peer rating forms exported from UTM e-Learning | Direct lecturer integration | Captures subjective end-of-semester ratings only; no live task tracking or multi-tool work logs | Desirable: Medium · Feasible: Medium · Viable: High | **2.70** (2nd) |
+| **4** | **GitHub-Only Commit Dashboard** | Automated read-only GitHub API commit & PR counts | Objective code logs with low manual entry | Fits Computing (`FC`) coding courses only; unsuitable for non-coding roles and excludes `FKE`/`FKM` Docs, CAD and Excel work | Desirable: Low · Feasible: Medium · Viable: Low | **2.65** (3rd) |
+| **5** | **JomKerja Unified Workspace (Selected)** | Room tasks + read-only GitHub, Google Docs, Figma APIs, weekly Excel/Forms/CAD uploads & e-Learning rosters standardized by `site_id` + SHA-256 hashing | Connects all faculty tools; automated ingestion, cleaning & PDPA 2010 privacy; A4 Lecturer Report + Cross-Faculty Dashboard | Requires initial room setup and student consent on join | Desirable: High (`83.7%` value) · Feasible: High (standard template + read-only sync) · Viable: High (scales across `FC`/`FKE`/`FKM`) | **4.80** (1st — Selected) |
+
+**Weighted Scoring Breakdown (Table 6 — Scale 1–5):**
+
+| Solution Idea | Fairness (25%) | Easy to Use (20%) | Multi-Tool (20%) | Lecturer Review (20%) | Campus Fit (15%) | Total Score |
+|---|---|---|---|---|---|---|
+| **1. WhatsApp Contribution Bot** | 2 | 5 | 1 | 1 | 4 | **2.50** (4th) |
+| **2. Shared Excel Weighted Tracker** | 3 | 2 | 1 | 3 | 3 | **2.40** (5th) |
+| **3. UTM e-Learning Peer Plugin** | 2 | 3 | 1 | 4 | 4 | **2.70** (2nd) |
+| **4. GitHub-Only Commit Dashboard** | 3 | 2 | 2 | 4 | 2 | **2.65** (3rd) |
+| **5. JomKerja Unified Workspace (Selected)** | 5 | 4 | 5 | 5 | 5 | **4.80** (1st) |
 
 ![Ideation Rules, Three Lenses & Solution Evaluation Matrix](../assets/diagrams/ideation-matrix.png)
 
@@ -56,9 +66,12 @@ During Ideate, our team generated multiple concepts and narrowed them down using
 - **Shortlist Voting Mix (Topic 4):** Most Rational — *UTM e-Learning Peer Plugin* (`2.70`) · Most Unexpected — *GitHub-Only Commit Dashboard* (`2.65`) · Most Likely to Delight — **JomKerja Unified Workspace** (`4.80`, Selected).
 - **Selected Solution:** **JomKerja Unified Workspace** — a multi-faculty project workspace and data pipeline that standardises tasks, schedules and read-only tool activity under a shared faculty code (`site_id`).
 - **Needs Addressed (from `docs/02-define.md`):** Directly covers `N1` (Communicate), `N2` (Decompose), `N3` (Track), `N4` (Remind), `N5` (Quantify), `N6` (Verify) and `N7` (Audit).
+- **Data Engineering Justification (from Team Report):**
+  - The four alternative concepts fell short against multi-faculty requirements (`N1–N7`): the **Shared Excel Tracker** (`2.40/5.00`) relies on manual entry without activity authentication; the **WhatsApp Bot** (`2.50/5.00`) counts messages rather than work quality; the **GitHub-Only Dashboard** (`2.65/5.00`) fits coding courses in `FC` but excludes non-coding roles plus `FKE` and `FKM`; and the **e-Learning Peer Plugin** (`2.70/5.00`) captures subjective end-of-semester ratings instead of live evidence.
+  - **JomKerja (`4.80/5.00`)** solves the problem through a structured data engineering pipeline: it ingests read-only activity logs from **GitHub, Google Docs, Figma, and Excel/CAD uploads** via APIs and batch imports, cleans and organises them under one shared `site_id` schema, protects student privacy using **SHA-256 hashing (`PDPA 2010`)**, and serves results as both a printable **A4 Lecturer Report** and a **Cross-Faculty Dashboard**.
 - **Why This Solution Won:**
   - **Highest Overall Score (`4.80 / 5.00`):** Outperformed all single-tool alternatives on Fairness (`5/5`), Multi-Tool Consolidation (`5/5`), Lecturer Review (`5/5`) and Campus Fit (`5/5`).
-  - **Cross-Faculty Scalability:** Works across `FC`, `FKE` and `FKM` by unifying GitHub, Google Docs, Figma, Excel/Forms uploads and e-Learning rosters instead of locking into code-only metrics.
+  - **Cross-Faculty Scalability:** Works across `FC`, `FKE` and `FKM` by unifying GitHub, Google Docs, Figma, Excel/Forms/CAD uploads and e-Learning rosters instead of locking into code-only metrics.
   - **Low Manual Overhead & Objective Proof:** Replaces chat-based guesswork (`59.5%`) with automated daily ingestion, data cleaning, PDPA privacy safeguards and a printable A4 Lecturer Report.
 
 ---

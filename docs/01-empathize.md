@@ -14,7 +14,7 @@ The Empathize phase focuses on understanding the experiences, challenges and nee
 | Research Method | Date(s) | Sample Size | Target Group | Evidence Link |
 |---|---|---|---|---|
 | Online Survey (Google Forms) | Dec 2026 | `n = 37` responses | UTM undergraduate students | [Survey Summary Chart](../assets/evidence/survey-summary-chart.png) |
-| Semi-Structured Interviews | Dec 2026 | `n = 3` (2 students, 1 lecturer) | UTM students & FC lecturer (Dr. Muhammad Luqman bin Mohd Shafie) | [Lecturer Interview](../assets/evidence/interview-dr-luqman.jpg) · [Student Interview](../assets/evidence/interview-student.jpg) |
+| Semi-Structured Interviews | Dec 2026 | `n = 3` (2 students, 1 lecturer) | UTM students & FC lecturer (Dr. Muhammad Luqman bin Mohd Shafie) | [Lecturer Interview](../assets/evidence/interview-dr-luqman.jpg) · [Student Interview](../assets/evidence/interview-student.jpg) · [Face-to-Face Student Interview](../assets/evidence/interview-student-02.jpg) |
 
 ![Survey Findings Summary](../assets/evidence/survey-summary-chart.png)
 
@@ -38,6 +38,7 @@ From the lecturer's perspective, Dr. Luqman mentioned that some students have co
 |---|---|---|
 | Lecturer Interview | Dr. Muhammad Luqman bin Mohd Shafie (Faculty of Computing, UTM) | ![Lecturer Interview — Dr. Muhammad Luqman](../assets/evidence/interview-dr-luqman.jpg) |
 | Student Interview | UTM Undergraduate Student | ![Student Interview — UTM Undergraduate](../assets/evidence/interview-student.jpg) |
+| Face-to-Face Student Interview | UTM Undergraduate Student | ![Face-to-Face Student Interview on Group Assignment Challenges](../assets/evidence/interview-student-02.jpg) |
 
 ### Identified User Needs
 Based on the survey and interview findings, students need better communication, clearer task responsibilities, a progress tracking dashboard and deadline reminders. They also need a more organised way to monitor individual contributions and distribute workloads fairly. These findings, together with the multi-faculty data source list below, form the basis for our student persona, Jason Lim, and the next phase, Define.

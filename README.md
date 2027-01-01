@@ -81,9 +81,7 @@ Each phase document below contains structured headings, rubric prompts and team 
 ```text
 .
 ├── .github/
-│   ├── assets/                        # project logos
-│   ├── ISSUE_TEMPLATE/                # Task & user-research issue templates
-│   └── PULL_REQUEST_TEMPLATE.md       # PR checklist
+│   └── assets/                        # project logos
 ├── assets/
 │   ├── data/                          # Simulated multi-faculty raw & cleaned CSV datasets
 │   ├── diagrams/                      # DFDs, personas, user journey maps, comparison dashboard
@@ -105,7 +103,7 @@ Each phase document below contains structured headings, rubric prompts and team 
 
 ## Contribution Workflow
 
-1. **Track work with Issues** — Open or claim a task using the [Design Thinking Task](.github/ISSUE_TEMPLATE/design-thinking-task.md) or [User Research Log](.github/ISSUE_TEMPLATE/user-research-log.md) issue template before starting work.
+1. **Track work with Issues** — Open or claim a task in [GitHub Issues](../../issues) before starting work.
 2. **Place files in the right folders** — Write phase notes in [`docs/`](docs/), upload diagrams, photos or screenshots to the matching subfolder in [`assets/`](assets/) and put final PDFs in [`report/`](report/) or [`slides/`](slides/).
 3. **Log every contribution** — Add a dated row to the root [`LOG_ACTIVITY.md`](LOG_ACTIVITY.md) table with the phase, member name, task, source or tool used and GitHub link.
-4. **Submit via Pull Request** — Use the [Pull Request template](.github/PULL_REQUEST_TEMPLATE.md) so teammates can review changes against the SCST1133 rubric before merging.
+4. **Review before pushing** — Check changes against the SCST1133 rubric so teammates and lecturers can trace every deliverable cleanly.

@@ -7,7 +7,7 @@ Place the finalized SCST1133 Design Thinking report PDF here as **`S03-G7.pdf`**
 | Milestone | Platform | Deadline |
 |---|---|---|
 | Report PDF Submission | UTM e-Learning | **Wed, 6 Jan 2027** |
-| Project Video (4–5 min) | YouTube (include link in report) | **Thu, 31 Dec 2026, 6.00 pm** |
+| Project Video (4–5 min) | YouTube (include link in report) | **Wed, 6 Jan 2027** |
 | Report PDF & LinkedIn Links | GitHub (`report/S03-G7.pdf`) & LinkedIn | **Thu, 7 Jan 2027, 6.00 pm** |
 
 ## SCST1133 Formatting & Content Rules

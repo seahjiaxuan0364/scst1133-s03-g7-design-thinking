@@ -57,7 +57,7 @@ Our project applies the five-stage Design Thinking process (*Empathize, Define, 
 |---|---|---|---|
 | Title Registration | Course Portal | Fri, 18 Dec 2026 | Done |
 | Final Report PDF (`S03-G7.pdf`) | UTM e-Learning · [`report/`](report/README.md) | Wed, 6 Jan 2027 | In Progress |
-| Project Video (4–5 min) | YouTube (link in report & README) | Thu, 31 Dec 2026, 6.00 pm | Pending |
+| Project Video (4–5 min) | YouTube (link in report & README) | Wed, 6 Jan 2027 | Pending |
 | Pecha Kucha Slides PDF (6–9 slides, 20s each) | GitHub · [`slides/`](slides/README.md) | Mon, 4 Jan 2027, 6.00 pm | Pending |
 | In-Class Pecha Kucha Presentation | Section 03 Lecture | Tue, 5 Jan 2027 | Pending |
 | Final Report PDF & LinkedIn Post Links | GitHub (`report/S03-G7.pdf`) & LinkedIn | Thu, 7 Jan 2027, 6.00 pm | Pending |

@@ -6,14 +6,14 @@ Place the finalized SCST1133 Design Thinking report PDF here as **`S03-G7.pdf`**
 
 | Milestone | Platform | Deadline |
 |---|---|---|
-| Report PDF Submission | UTM e-Learning | **Thu, 31 Dec 2026, 6.00 pm** |
+| Report PDF Submission | UTM e-Learning | **Wed, 6 Jan 2027** |
 | Project Video (4–5 min) | YouTube (include link in report) | **Thu, 31 Dec 2026, 6.00 pm** |
 | Report PDF & LinkedIn Links | GitHub (`report/S03-G7.pdf`) & LinkedIn | **Thu, 7 Jan 2027, 6.00 pm** |
 
 ## SCST1133 Formatting & Content Rules
 
 - **Filename:** `S03-G7.pdf`
-- **Word Count:** **1,000 – 1,500 words** for body prose *(tables and figures are excluded from the word count)*.
+- **Word Count:** No word limit, following the lecturer's latest announcement.
 - **Document Tool & Layout:** Formatted in MS Word (exported to PDF) with:
   - Cover page (Project Title, all 4 member names + photos, Course Code & Name, Section 03, Lecturer: Assoc. Prof. Dr. Mohd Shahizan Othman)
   - Auto-generated **Table of Contents**
@@ -30,12 +30,12 @@ Place the finalized SCST1133 Design Thinking report PDF here as **`S03-G7.pdf`**
 - [ ] Problem, Solution & Team Working
 - [ ] Design Thinking Assessment Points (phase transitions & end-of-project demonstration)
 - [ ] Design Thinking Steps & Evidence:
-  - [ ] Empathize (user research summary, Q&A, observation photos, composite character)
+  - [ ] Empathize (user research summary, Q&A, data source inventory, persona and empathy map)
   - [ ] Define (problem statement, persona, journey map, list of needs as verbs)
-  - [ ] Ideate (brainstorming, 3–5 data-based ideas, selected solution)
-  - [ ] Prototype (low-fidelity wireframes, Data Flow Diagram, Figma interactive prototype walkthrough)
-  - [ ] Test (testing protocol, real UTM feedback summary, final refinements)
-- [ ] Individual Reflections (all 4 members — Questions 1, 2, and 3)
+  - [ ] Ideate (brainstorming, five data-based ideas, selected solution)
+  - [ ] Prototype (low-fidelity wireframes, Data Flow Diagram, lifecycle architecture, data rules, governance, Figma prototype walkthrough, Cross-Faculty Dashboard)
+  - [ ] Test (testing protocol, simulated evaluation results, final refinements)
+- [ ] Individual Reflections (all 4 members — Questions 1, 2 and 3)
 - [ ] Task of Each Member & GitHub Activity Log link
 - [ ] Conclusion
 - [ ] References (Harvard UTM format)

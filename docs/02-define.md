@@ -17,13 +17,13 @@ The Define phase focuses on identifying the main problems faced by UTM students 
 
 Based on these findings, our group developed a User Persona (**Jason Lim**) and a five-stage User Journey Map to represent the experiences and needs of students during group assignments. The target users need clearer task allocation, better communication, progress monitoring and a fairer way to track individual contributions.
 
-Therefore, our group identified the main problem for students and lecturers across multiple faculties (`FC`, `FKE` and `FKM`) as the lack of a centralised platform to manage fragmented project data from separate tools into clear task ownership, live progress visibility and verifiable individual contribution records effectively. This problem statement provides a clear direction for developing a suitable solution in the next phase, Ideate.
+Therefore, our group identified the main problem for students and lecturers across multiple faculties (`FC`, `FKE` and `FKM`) as the lack of a centralised platform to manage fragmented project data from separate tools into clear task ownership, live progress visibility and verifiable individual contribution records for each group assignment. This problem statement provides a clear direction for developing a suitable solution in the next phase, Ideate.
 
 **Synthesis from Empathize to Define (Cause-and-Effect Cycle):**
 Analysis of the survey (`n = 37`) and interviews with two UTM students and one lecturer (**Dr. Luqman**) reveals a clear cause-and-effect cycle: because teams rely primarily on chat apps such as WhatsApp (`78.4%`) and Telegram (`43.2%`), `59.5%` monitor contributions through informal chat updates rather than actual work evidence. This unsupervised workflow drives unclear task responsibilities (`43.2%`), difficulty tracking live progress (`43.2%`), missed deadlines (`18.9%`) and limited actual work verification (`16.2%`). By the end of the semester, `75.7%` experience unequal workload distribution, leaving `54.1%` only neutral about workload fairness while lecturers distribute marks equally during group assessments.
 
 **Re-framed Point-of-View (POV) & Data Problem Statement (Evidence-Backed):**
-> **Jason Lim** (a UTM student coordinating group projects across `FC`, `FKE` and `FKM`) needs a clear, low-effort way to **assign weighted tasks, collect verified work activity across tools and record individual contributions in one shared view** because `75.7%` of surveyed students (`n = 37`) face unequal workloads while `59.5%` rely on informal chat replies where task owners, file versions and effort records are retyped, delayed, duplicated or lost. From the Course Lecturer's perspective, **Dr. Luqman** confirmed that existing tracking systems waste time due to complexity—so the solution must balance accurate evidence with minimal manual effort.
+> **Jason Lim** (a UTM student coordinating group projects across `FC`, `FKE` and `FKM`) needs a clear, low-effort way to **assign weighted tasks, collect verified work activity across tools and record individual contributions in one shared view** because `75.7%` of surveyed students (`n = 37`) face unequal workloads while `59.5%` rely on informal chat replies where task owners, file versions and effort records are retyped, delayed, duplicated or lost. From the Course Lecturer's perspective, **Dr. Luqman** pointed out that some tracking platforms are complicated and may waste time, so the solution must balance accurate evidence with minimal manual effort.
 
 **Data Engineering Problem Statement:**
 Viewed through a Data Engineering lens, UTM's group-assignment challenge is a **multi-site data consolidation problem** characterised by manual effort, inconsistent formats, delayed visibility and difficult comparisons across faculties (`FC`, `FKE` and `FKM`) due to the lack of a shared schema.
@@ -74,8 +74,8 @@ Viewed through a Data Engineering lens, UTM's group-assignment challenge is a **
 | **N3** | **Track** live member progress and shared files in one central dashboard | All Team Members | Difficulty tracking progress (`43.2%`; `62.2%` dashboard; `43.2%` file sharing) |
 | **N4** | **Remind** teammates early about approaching internal and final deadlines | All Team Members | Missed deadlines (`18.9%`; `51.4%` deadline reminder demand) |
 | **N5** | **Quantify** individual contributions fairly using real work evidence | Students & Course Lecturer | Unequal workload (`75.7%`; `59.5%` chat tracking; `83.7%` contribution tracker value) |
-| **N6** | **Verify** completed work against rubric criteria before submission | Group Leader & Members | Last-minute merging gaps and incomplete work found during Submission stage |
-| **N7** | **Audit** verified contribution records quickly during peer grading | Course Lecturer | Unfair peer assessment (`24.3%` peer feedback demand; `37.8%` accurate tracking) |
+| **N6** | **Verify** completed work against rubric criteria before submission | Group Leader & Members | Last-minute merging gaps during Submission stage |
+| **N7** | **Audit** verified contribution records quickly during peer grading | Course Lecturer | Unfair peer assessment (`24.3%` peer assessment; `37.8%` accurate tracking) |
 
 ---
 

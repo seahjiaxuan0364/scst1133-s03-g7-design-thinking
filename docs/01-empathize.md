@@ -11,13 +11,10 @@
 
 The Empathize phase focuses on understanding the experiences, challenges and needs of UTM students when working on group assignments. To collect information, our group conducted a Google Forms survey involving 37 respondents and conducted interviews with two UTM students and one lecturer, Dr. Muhammad Luqman bin Mohd Shafie.
 
-> **Empathise Activities (Topic 4):** **Observe** (watch students in context) · **Engage** (interviews & conversations) · **Immerse** (experience group assignment pain firsthand).
-
 | Research Method | Date(s) | Sample Size | Target Group | Evidence Link |
 |---|---|---|---|---|
 | Online Survey (Google Forms) | Dec 2026 | `n = 37` responses | UTM undergraduate students | [Survey Summary Chart](../assets/evidence/survey-summary-chart.png) |
 | Semi-Structured Interviews | Dec 2026 | `n = 3` (2 students, 1 lecturer) | UTM students & FC lecturer (Dr. Muhammad Luqman bin Mohd Shafie) | [Lecturer Interview](../assets/evidence/interview-dr-luqman.jpg) · [Student Interview](../assets/evidence/interview-student.jpg) |
-| Campus Observations | _[Pending]_ | _[Pending]_ | UTM study spaces & group work sessions | _[Link photos in `../assets/evidence/`]_ |
 
 ![Survey Findings Summary](../assets/evidence/survey-summary-chart.png)
 
@@ -31,7 +28,9 @@ In terms of workload satisfaction, **54.1%** of respondents were neutral. Meanwh
 ### Interview Findings
 To gain deeper insights, our group conducted interviews with two students who have experience completing group assignments and one lecturer, Dr. Muhammad Luqman bin Mohd Shafie. The interviews explored their experiences with workload distribution, communication, task management and contribution monitoring.
 
-The student interviews highlighted several important issues. Students may experience unequal workloads when some members contribute less than others. Poor communication and unclear task responsibilities can also cause confusion and delays. The lecturer interview reinforced the need for clear, verifiable contribution evidence when assessing individual effort in group projects. Both student and lecturer discussions highlighted the usefulness of a contribution tracking system to improve task organisation and provide clearer records of individual contributions.
+The student interviews highlighted several important issues. Students may experience unequal workloads when some members contribute less than others. Poor communication and unclear task responsibilities can also cause confusion and delays. Both student interviews highlighted the potential usefulness of a contribution tracking system to improve task organisation and provide clearer records of individual contributions.
+
+From the lecturer's perspective, Dr. Luqman mentioned that some students have complained about unequal workload distribution in group assignments. He also pointed out that although various contribution tracking websites are already available, some platforms are complicated to use and may waste both students' and lecturers' time. Therefore, the proposed platform should focus on simplicity and ease of use. It should help students manage their tasks and track contributions efficiently while allowing lecturers to review group members' participation without unnecessary complexity.
 
 #### Interview Evidence
 
@@ -41,15 +40,15 @@ The student interviews highlighted several important issues. Students may experi
 | Student Interview | UTM Undergraduate Student | ![Student Interview — UTM Undergraduate](../assets/evidence/interview-student.jpg) |
 
 ### Identified User Needs
-Based on the survey and interview findings, students need better communication, clearer task responsibilities, a progress tracking dashboard and deadline reminders. They also need a more organised way to monitor individual contributions and distribute workloads fairly. These findings provide a foundation for the next phase, Define.
+Based on the survey and interview findings, students need better communication, clearer task responsibilities, a progress tracking dashboard and deadline reminders. They also need a more organised way to monitor individual contributions and distribute workloads fairly. These findings, together with the multi-faculty data source list below, form the basis for our student persona, Jason Lim, and the next phase, Define.
 
 ### Data Source Inventory (Multi-Site Data Engineering Element)
 
 | Data Source | Site / Faculty | Data Owner | Format | Frequency |
 |---|---|---|---|---|
-| **JomKerja Room & Tasks** | `FC`, `FKE`, `FKM` | Group Leaders | JSON (App Events) | Real-time (on submit) |
+| **JomKerja Room & Tasks** | `FC`, `FKE`, `FKM` | Group Leaders | JSON (App Events) | Real-time / Event-driven |
 | **GitHub Activity API** | `FC` | Student Teams | JSON (Read-Only API) | Daily Incremental |
-| **Google Drive / Docs Logs** | `FC`, `FKE`, `FKM` | Student Teams | JSON / CSV Revisions | Daily Incremental |
+| **Google Drive / Docs Logs** | `FC`, `FKE` | Student Teams | JSON (Read-Only API) | Daily Incremental |
 | **Figma Version History** | `FC`, `FKM` | Student Teams | JSON (Read-Only API) | Daily Incremental |
 | **Excel, Forms & CAD/Lab Uploads** | `FKE`, `FKM` | Group Leaders & Teams | `.xlsx` / CSV / CAD-Lab | Weekly Batch |
 | **UTM e-Learning Roster** | `FC`, `FKE`, `FKM` | Course Lecturers | CSV / Excel Export | Per Semester (Full Load) |
@@ -60,26 +59,15 @@ Based on the survey and interview findings, students need better communication, 
 
 | No | Question Asked | Participant(s) | Key Response / Verified Finding | Insight / Pain Point |
 |---|---|---|---|---|
-| 1 | Have you experienced unequal workload distribution in group assignments? | UTM Survey (`n = 37`) & 3 Interviewees (2 Students, 1 Lecturer) | `75.7%` answered frequently (`24.3%`) or sometimes (`51.4%`); interviewees confirmed imbalance grows when quieter members delay work. | Unequal workload is a recurring norm rather than an edge case. |
+| 1 | Have you experienced unequal workload distribution in group assignments? | UTM Survey (`n = 37`) & 3 Interviewees (2 Students, 1 Lecturer) | `75.7%` answered frequently (`24.3%`) or sometimes (`51.4%`); interviewees confirmed imbalance happens when some members contribute less. | Unequal workload is a recurring norm rather than an edge case. |
 | 2 | What are the biggest challenges managing group assignments? | UTM Survey (`n = 37`) & 3 Interviewees (2 Students, 1 Lecturer) | Poor communication (`62.2%`), unclear responsibilities (`43.2%`), difficulty tracking progress (`43.2%`), lack of cooperation (`32.4%`) and missed deadlines (`18.9%`). | Confusion over task ownership and slow chat updates delay group delivery. |
 | 3 | Which communication platforms do you use and how do you monitor contributions? | UTM Survey (`n = 37`) | WhatsApp (`78.4%`) and Telegram (`43.2%`) dominate; `59.5%` rely on chat updates vs. only `16.2%` reviewing actual work. | Contribution tracking depends on informal chat messages rather than work proof. |
-| 4 | How satisfied are you with current workload splits and how useful is a tracker? | UTM Survey (`n = 37`) | `54.1%` remain neutral on current fairness, while `83.7%` rate a contribution tracker very (`37.8%`) or moderately (`45.9%`) useful. | Students tolerate current group issues only because no fair tracker exists. |
-| 5 | Which platform features and improvements matter most to UTM teams? | UTM Survey (`n = 37`) & 3 Interviewees (2 Students, 1 Lecturer) | Progress dashboard (`62.2%`), deadline reminders (`51.4%`), task management (`48.6%`), file sharing (`43.2%`) and better communication (`73.0%`). | Students and lecturers want one shared workspace combining tasks, deadlines, files and clear records. |
+| 4 | How satisfied are you with current workload splits and how useful is a tracker? | UTM Survey (`n = 37`) | `54.1%` remain neutral on current fairness, while `83.7%` rate a contribution tracker very (`37.8%`) or moderately (`45.9%`) useful. | Most students feel neutral about fairness, but most would find a tracker useful. |
+| 5 | Which platform features and improvements matter most to UTM teams? | UTM Survey (`n = 37`) & 3 Interviewees (2 Students, 1 Lecturer) | Progress dashboard (`62.2%`), deadline reminders (`51.4%`), task management (`48.6%`), file sharing (`43.2%`) and better communication (`73.0%`); Dr. Luqman stressed simplicity and low overhead. | Students and lecturers want one shared workspace combining tasks, deadlines, files and clear records. |
 
 ---
 
-## 3. Campus Observation Notes & Photos
-
-<!-- Upload anonymized observation photos to ../assets/evidence/ and link them below with date, location and observed behavior. -->
-
-| No | Date & Location | Observed Workflow / Behavior | Evidence Photo |
-|---|---|---|---|
-| 1 | | | `![Observation 1](../assets/evidence/campus-observation-01.jpg)` |
-| 2 | | | `![Observation 2](../assets/evidence/campus-observation-02.jpg)` |
-
----
-
-## 4. Empathy Map
+## 3. Empathy Map
 
 ![UTM Student Persona & Empathy Map](../assets/diagrams/persona-empathy-map.png)
 
@@ -96,7 +84,7 @@ Based on the survey and interview findings, students need better communication, 
 
 ---
 
-## 5. Composite Character
+## 4. Composite Character
 
 | Attribute | Details (from Team Research) |
 |---|---|
@@ -110,7 +98,7 @@ Based on the survey and interview findings, students need better communication, 
 
 ---
 
-## 6. Phase Transition Assessment (Empathize → Define)
+## 5. Phase Transition Assessment (Empathize → Define)
 
 - **Checklist / Readiness Note:** Completed `n = 37` UTM student survey, 2 student interviews and 1 lecturer interview (Dr. Muhammad Luqman bin Mohd Shafie), multi-faculty data source inventory (`FC`, `FKE` and `FKM`), Empathy Map and composite character (`Jason Lim`). Verified recurring pain points justify reframing the problem in Phase 2.
 - **Logged in [`LOG_ACTIVITY.md`](../LOG_ACTIVITY.md):** [x] Yes

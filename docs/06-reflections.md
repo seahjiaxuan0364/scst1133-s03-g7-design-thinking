@@ -49,13 +49,13 @@
 ## Member 4 — Siti Nuraishah binti Mohd Hatta
 
 1. **What is your goal/dream with regard to your course/programme?**
-   > _[Write your personal response here]_
+   > My primary objective in the Data Engineering programme is to develop into a capable engineer who can turn raw data into reliable, actionable solutions for everyday challenges. As I progress through my studies, I aim to master essential technical foundations such as coding, database systems, data analysis and cloud technologies while gaining practical exposure through coursework and internships to ensure I am well-equipped for the tech sector.
 
 2. **How does this design thinking impact on your goal/dream with regard to your programme?**
-   > _[Write your personal response here]_
+   > Engaging in this Design Thinking project has broadened how I approach problem-solving. Rather than rushing straight into technical solutions, I have learned the value of stepping back to empathize with users, understand their actual pain points and view issues from multiple angles. It also highlighted the importance of thoughtful planning and continuous refinement to build trustworthy systems, while sharpening my creativity, adaptability and ability to collaborate effectively with others.
 
 3. **What is the action/improvement/plan necessary for you to improve your potential in the industry?**
-   > _[Write your personal response here]_
+   > To get ready for a future career in the field, I intend to actively expand my skills beyond the classroom by working on independent projects with real-world datasets and consistently practicing tools like Python and SQL. I also plan to attend workshops, industry talks and hackathons and pursue relevant certifications. Alongside my technical growth, I will focus on refining my time management, communication and teamwork abilities, while remaining curious and receptive to constructive feedback.
 
 ---
 
@@ -63,7 +63,7 @@
 
 | Member | Primary Responsibilities | Key Outputs / Links |
 |---|---|---|
-| **Muhammad Amir Mujahid Nasrullah bin Imam Sunaryo** (`A26CS0203`) | Project Leader, Prototype & Data Engineering Lead (DFD, CSVs, Figma, Diagrams) & QA (`#8`, `#9`, `#13`, `#14`) | [docs/04-prototype.md](04-prototype.md), [Editable DFD](../assets/diagrams/jomkerja-dfd-level0-level1.drawio), [312-Row Multi-Faculty CSVs](../assets/data/), [Comparison Dashboard](../assets/diagrams/faculty-comparison-dashboard.png), [Figma Prototype](https://www.figma.com/proto/XTq5hgKjSCTvnDoUXtBeXt?node-id=6-2&starting-point-node-id=6-2), Phase 5 Google Form & diagrams |
+| **Muhammad Amir Mujahid Nasrullah bin Imam Sunaryo** (`A26CS0203`) | Project Leader, Prototype & Data Engineering Lead (DFD, CSVs, Figma, Diagrams) & QA (`#8`, `#9`, `#13`, `#14`) | [docs/04-prototype.md](04-prototype.md), [Editable DFD](../assets/diagrams/jomkerja-dfd-level0-level1.drawio), [312-Row Multi-Faculty CSVs](../assets/data/), [Lifecycle Architecture](../assets/diagrams/jomkerja-data-engineering-lifecycle.drawio), [Figma Prototype](https://www.figma.com/proto/XTq5hgKjSCTvnDoUXtBeXt?node-id=6-2&starting-point-node-id=6-2), [Cross-Faculty Dashboard](https://www.figma.com/proto/XTq5hgKjSCTvnDoUXtBeXt?node-id=68-2&starting-point-node-id=68-2), Phase 5 Google Form & diagrams |
 | **Nur Amni Najiha binti Nor Hizam** (`A26CS0289`) | Testing & Video Demonstration Lead (`#10`, `#11`, `#15`) | [docs/05-test.md](05-test.md) (usability testing protocol, `n = 12` evaluation analysis and four refinements), 4–5 min YouTube demonstration video |
 | **Seah Jia Xuan** (`A26CS0364`) | Project Assistant · Repository Owner, Empathize & Slides Lead (`#1`–`#3`, `#16`; co-drafted `#4`–`#5`) | Repository setup & initial log, [docs/01-empathize.md](01-empathize.md) (`n = 37` survey, 2 student interviews and 1 lecturer interview with Dr. Luqman), [docs/02-define.md](02-define.md) draft (Jason Lim persona & journey map), [slides/](../slides/README.md) |
 | **Siti Nuraishah binti Mohd Hatta** (`A26CS0377`) | Define & Ideate Lead, Team Pack & Final Links (`#4`–`#7`, `#12`, `#17`) | [docs/02-define.md](02-define.md), [docs/03-ideate.md](03-ideate.md) (five-option evaluation & JomKerja selection rationale), reflections collection & final GitHub/LinkedIn links |

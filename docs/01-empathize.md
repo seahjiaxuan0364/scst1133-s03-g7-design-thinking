@@ -91,7 +91,7 @@ Based on the survey and interview findings, students need better communication, 
 
 | Attribute | Details (from Team Research) |
 |---|---|
-| **Composite Name & Role** | **Jason Lim** — UTM Undergraduate Student (frequent group contributor / coordinator) |
+| **Composite Name & Role** | **Jason Lim**, 20 — UTM Undergraduate Student (frequent group contributor / coordinator) |
 | **Year / Programme (UTM)** | Faculty of Computing, Universiti Teknologi Malaysia (UTM Skudai) |
 | **Typical Group Size & Tools Used** | 4–5 members per project; WhatsApp (`78.4%`), Telegram (`43.2%`), Google Drive, GitHub and Figma |
 | **Primary Goals** | Complete group assignments fairly with balanced workloads, clear task ownership and verifiable individual contribution records for peer grading |

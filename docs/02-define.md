@@ -42,7 +42,7 @@ Viewed through a Data Engineering lens, UTM's group-assignment challenge is a **
 | Field | Persona Details |
 |---|---|
 | **Name & Archetype** | **Jason Lim** — UTM Undergraduate Student (Group Assignment Coordinator) |
-| **Demographics (Programme / Year)** | Undergraduate, Faculty of Computing, UTM Skudai (representative of project-based courses across `FC`, `FKE` and `FKM`) |
+| **Demographics (Programme / Year)** | Age 20, undergraduate, Faculty of Computing, UTM Skudai (representative of project-based courses across `FC`, `FKE` and `FKM`) |
 | **Context / Group Role** | Works in 4–5 member course project teams with shared group marks and end-of-semester peer assessment |
 | **Goals & Motivations** | Complete group assignments fairly, keep task ownership and internal deadlines clear and maintain accurate contribution proof for grading |
 | **Tools Currently Used** | WhatsApp (`78.4%`), Telegram (`43.2%`), Google Drive / Docs, GitHub (`FC`), Figma (`FC`, `FKM`), Excel / CAD-Lab uploads (`FKE`, `FKM`) and UTM e-Learning |

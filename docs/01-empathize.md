@@ -19,18 +19,20 @@ The Empathize phase focuses on understanding the experiences, challenges and nee
 ![Survey Findings Summary](../assets/evidence/survey-summary-chart.png)
 
 ### Survey Findings
-The survey results revealed that **75.7%** of respondents had experienced unequal workload distribution either frequently (`24.3%`) or sometimes (`51.4%`). Poor communication was identified as the biggest challenge, selected by **62.2%** of respondents. Additionally, **43.2%** experienced unclear task responsibilities, while another **43.2%** had difficulty tracking members' progress.
+The survey results showed that **75.7%** of respondents had experienced unequal workload distribution frequently (`24.3%`) or sometimes (`51.4%`). Poor communication was the biggest challenge (**62.2%**), followed by unclear task responsibilities (**43.2%**) and difficulty tracking members' progress (**43.2%**).
 
-Regarding communication platforms, WhatsApp was the most commonly used platform (**78.4%**), followed by Telegram (**43.2%**). Furthermore, **59.5%** of respondents monitored members' contributions through group chat updates, showing that contribution monitoring often relies on communication rather than direct work evidence.
+WhatsApp was the most commonly used platform (**78.4%**), followed by Telegram (**43.2%**). Meanwhile, **59.5%** monitored members' contributions through group chat updates, indicating a lack of direct work evidence.
 
-In terms of workload satisfaction, **54.1%** of respondents were neutral. Meanwhile, **83.7%** considered a contribution tracking system very useful (`37.8%`) or moderately useful (`45.9%`). The most preferred platform feature was a progress tracking dashboard (**62.2%**), followed by deadline reminders (**51.4%**) and task assignment management (**48.6%**). Better communication was also the most selected improvement, with **73.0%** of respondents choosing this option.
+Regarding workload satisfaction, **54.1%** of respondents were neutral. Additionally, **83.7%** considered a contribution tracking system very (`37.8%`) or moderately useful (`45.9%`). The most preferred features were a progress tracking dashboard (**62.2%**), deadline reminders (**51.4%**) and task assignment management (**48.6%**). Better communication was the most selected improvement, with **73.0%** of respondents choosing this option.
 
 ### Interview Findings
-To gain deeper insights, our group conducted interviews with two students who have experience completing group assignments and one lecturer, Dr. Muhammad Luqman bin Mohd Shafie. The interviews explored their experiences with workload distribution, communication, task management and contribution monitoring.
+To gain deeper insights, our group interviewed two students with group assignment experience and one lecturer, Dr. Muhammad Luqman bin Mohd Shafie. The interviews explored workload distribution, communication, task management and contribution monitoring.
 
-The student interviews highlighted several important issues. Students may experience unequal workloads when some members contribute less than others. Poor communication and unclear task responsibilities can also cause confusion and delays. Both student interviews highlighted the potential usefulness of a contribution tracking system to improve task organisation and provide clearer records of individual contributions.
+The student interviews highlighted issues such as unequal workloads, poor communication and unclear task responsibilities, which can cause confusion and delays. Both students also recognised the usefulness of a contribution tracking system for better task organisation and clearer contribution records.
 
-From the lecturer's perspective, Dr. Luqman mentioned that some students have complained about unequal workload distribution in group assignments. He also pointed out that although various contribution tracking websites are already available, some platforms are complicated to use and may waste both students' and lecturers' time. Therefore, the proposed platform should focus on simplicity and ease of use. It should help students manage their tasks and track contributions efficiently while allowing lecturers to review group members' participation without unnecessary complexity.
+From the lecturer's perspective, Dr. Luqman mentioned that some students had complained about unequal workloads. He also pointed out that existing contribution tracking websites can be complicated and time-consuming for both students and lecturers.
+
+Therefore, our proposed platform should be simple and easy to use, helping students manage tasks and track contributions while allowing lecturers to review individual participation efficiently.
 
 #### Interview Evidence
 
